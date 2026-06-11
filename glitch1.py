@@ -35,7 +35,7 @@ mask = cv2.morphologyEx(
 )
 
 # ----------------------------
-# CHUNK DISSOLVE
+# CHUNK DISSOLVE 
 # ----------------------------
 
 for y in range(0, h, 4):

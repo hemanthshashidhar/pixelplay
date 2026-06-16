@@ -4,7 +4,7 @@ import cv2
 import random
  
 # ----------------------------------
-# CONFIG
+# CONFIG 
 # ----------------------------------
 
 INPUT_IMAGE = "input/image.jpg"
